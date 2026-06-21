@@ -1,0 +1,23 @@
+{
+  "saldo": 1500,
+  "movimentacoes": [
+    {
+      "tipo": "entrada",
+      "categoria": "Salário",
+      "valor": 2000,
+      "data": "2026-06-20"
+    },
+    {
+      "tipo": "saida",
+      "categoria": "Mercado",
+      "valor": 100,
+      "data": "2026-06-21"
+    },
+    {
+      "tipo": "saida",
+      "categoria": "Farmácia",
+      "valor": 200,
+      "data": "2026-06-19"
+    }
+  ]
+}

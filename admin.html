@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Painel Admin</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Painel Admin</h1>
+
+<div id="login">
+    <input id="senha" type="password" placeholder="Senha">
+    <button onclick="login()">Entrar</button>
+</div>
+
+<div id="painel" style="display:none">
+
+    <h2>Nova Movimentação</h2>
+
+    <select id="tipo">
+        <option value="entrada">Entrada</option>
+        <option value="saida">Saída</option>
+    </select>
+
+    <input id="categoria" placeholder="Categoria">
+    <input id="valor" type="number" placeholder="Valor">
+    <input id="data" type="date">
+
+    <button onclick="adicionar()">Adicionar</button>
+
+    <pre id="preview"></pre>
+
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
